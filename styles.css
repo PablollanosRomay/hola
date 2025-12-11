@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff;
+  color: #222;
+  transition: 0.3s;
+}
+
+/* BOTÓN CLARO */
+#modoToggle {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* MODO OSCURO */
+body.oscuro {
+  background: #111;
+  color: #eee;
+}
+
+/* BOTÓN OSCURO */
+body.oscuro #modoToggle {
+  background: #fff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #d32f2f;
+  color: white;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 40px;
+  text-align: center;
+}
+
+.media img {
+  width: 70%;
+  border-radius: 10px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.menu-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.item {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: #222;
+  transition: 0.3s;
+}
+
+body.oscuro .item {
+  background: #222;
+  color: #fff;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contacto {
+  padding: 20px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+form button {
+  padding: 10px 20px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #d32f2f;  /* color igual al header */
+  color: white;
+  margin-top: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+body.oscuro footer {
+  background: #222;
+  color: #fff;
+}

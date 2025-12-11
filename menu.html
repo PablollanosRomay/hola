@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú - Pollos al Spiedo & Broaster</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="contenido">
+    <header>
+      <h1>Menú</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button id="modoToggle">🌙</button>
+    </header>
+
+    <section class="menu-intro">
+      <h2>Descubre nuestro delicioso menú</h2>
+      <p>
+        En Pollos al Spiedo & Broaster tenemos opciones para todos los gustos. Desde porciones individuales hasta pollos enteros 
+        para compartir en familia. Cada plato está preparado con ingredientes frescos y nuestra receta especial de especias.
+      </p>
+      <p>
+        Puedes combinar tus platos favoritos con guarniciones tradicionales como papas, ensaladas y salsas caseras. 
+        ¡Te invitamos a explorar todas nuestras opciones y aprovechar nuestras promociones!
+      </p>
+    </section>
+
+    <section class="menu-grid">
+      <div class="item">
+        <h3>Porción individual</h3>
+        <img src="porcion.jpg" alt="Porción individual">
+        <p>Precio: Bs 15</p>
+        <p>Ideal para una persona con hambre moderada. Crujiente y jugosa.</p>
+      </div>
+      <div class="item">
+        <h3>Cuarto de pollo</h3>
+        <img src="cuarto.jpg" alt="Cuarto de pollo">
+        <p>Precio: Bs 25</p>
+        <p>Perfecto para compartir entre dos. Con guarnición opcional.</p>
+      </div>
+      <div class="item">
+        <h3>Medio pollo</h3>
+        <img src="medio.jpg" alt="Medio pollo">
+        <p>Precio: Bs 45</p>
+        <p>Una opción generosa para una comida completa. Incluye especias especiales.</p>
+      </div>
+      <div class="item">
+        <h3>Polo entero</h3>
+        <img src="entero.jpg" alt="Pollo entero">
+        <p>Precio: Bs 80</p>
+        <p>Perfecto para la familia o reuniones. Cocinado al spiedo, tierno y jugoso.</p>
+      </div>
+    </section>
+
+    <section class="promociones">
+      <h2>Promociones Especiales</h2>
+      <p>
+        Aprovecha nuestros combos familiares y descuentos por pedidos grandes. 
+        Cada semana tenemos nuevas promociones, ¡no te las pierdas!
+      </p>
+    </section>
+  </div>
+
+  <a class="whatsapp" href="https://wa.me/59170000000" target="_blank">WhatsApp</a>
+
+  <footer>
+    <p>© 2025 Pollos al Spiedo & Broaster — Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('modoToggle').onclick = () => {
+      document.body.classList.toggle('oscuro');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Contacto</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button id="modoToggle">🌙</button>
+</header>
+
+<section class="contacto">
+  <h2>Información</h2>
+  <p>📞 Celular: 70000000</p>
+  <p>📍 Ubicación: Tu dirección</p>
+  <p>📞 Celular: 70000000</p>
+  <p>📍 Ubicación: Tu dirección</p>
+
+  <h3>Formulario</h3>
+  <form>
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Teléfono">
+    <textarea placeholder="Mensaje"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<a class="whatsapp" href="https://wa.me/59170000000" target="_blank">WhatsApp</a>
+<script>
+document.getElementById('modoToggle').onclick = () => {
+ document.body.classList.toggle('oscuro');
+};
+</script>
+<footer>
+  <p>© 2025 Pollos al Spiedo & Broaster — Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>

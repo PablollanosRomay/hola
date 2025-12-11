@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollos al Spiedo - Inicio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="contenido">
+    <header>
+      <h1>Pollos al Spiedo & Broaster</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <button id="modoToggle">🌙</button>
+    </header>
+
+    <section class="hero">
+      <h2>Buena atención y sabor inigualable</h2>
+      <p>
+        Bienvenido a nuestra pollería, donde cada plato es preparado con cariño y dedicación. 
+        Nuestro pollo al spiedo y broaster se cocina con ingredientes frescos y una mezcla de especias únicas 
+        que le dan un sabor inconfundible. Desde la mañana temprano seleccionamos los mejores productos, 
+        garantizando calidad y frescura en cada porción. Además, nuestra atención al cliente es personalizada, 
+        asegurándonos de que cada visita sea una experiencia agradable. 
+        Ya sea para llevar o para disfrutar en nuestro local, queremos que cada bocado te haga volver por más.
+      </p>
+      <p>
+        También ofrecemos promociones especiales, combos familiares y un ambiente acogedor para toda la familia. 
+        Nuestra pasión por la comida nos impulsa a mejorar constantemente y escuchar tus sugerencias. 
+        ¡Ven y descubre por qué somos la pollería favorita de la ciudad!
+      </p>
+      <div class="media">
+        <img src="tu-imagen.jpg" alt="Pollería">
+        <img src="tu-imagen.jpg" alt="Pollería">
+        <img src="tu-imagen.jpg" alt="Pollería">
+      </div>
+    </section>
+  </div>
+
+  <a class="whatsapp" href="https://wa.me/59170000000" target="_blank">WhatsApp</a>
+
+  <footer>
+    <p>© 2025 Pollos al Spiedo & Broaster — Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('modoToggle');
+    btn.onclick = () => {
+      document.body.classList.toggle('oscuro');
+    };
+  </script>
+</body>
+</html>
